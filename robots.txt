@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://santhosh-006.github.io/Bid-Boss/sitemap.xml
